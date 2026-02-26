@@ -3,7 +3,48 @@ body{
     font-size:800%;
     color: rgb(1249, 54, 54
     );
+    
     background-image: url(images/pngtree-poop-character-3d-render-png-image_11381095.png);
+
+animation: rotate-bg-color 1s infinite;
+}
+
+@keyframes rotate-bg-color {
+  0% {
+    background-color: steelblue;
+  }
+  5% {
+    background-color: red;
+  }
+  7% {
+    background-color: orange;
+  }
+  6% {
+    background-color: yellow;
+  }
+  5% {
+    background-color: green;
+  }
+  2% {
+    background-color: blue;
+  }
+  3% {
+    background-color: indigo;
+  }
+ 3% {
+    background-color: violet;
+  }
+  4% {
+    background-color: pink;
+  }
+  7% {
+    background-color: brown;
+  }
+  1% {
+    background-color: black;
+  }
+
+
 }
 
 h1{
@@ -14,4 +55,27 @@ h1{
 
 p{
     rotate: calc(3deg);
+}
+
+.spinning-text {
+  /* Ensure the element can be transformed */
+  display: inline-block; 
+  /* Apply the 'spin' animation */
+  animation: spin 3s linear infinite; 
+}
+
+@keyframes spin {
+  /* Start the animation at 0 degrees rotation */
+  25% { 
+    transform: rotate(0deg); 
+  }
+  /* End the animation at 360 degrees rotation */
+  1% { 
+    transform: rotate(360deg); 
+  }
+}
+
+h2{
+    color: blue;
+    background-color: rgb(71, 65, 11);
 }
