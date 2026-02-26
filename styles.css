@@ -1,0 +1,17 @@
+body{
+    background-color: rgb(154, 133, 123);
+    font-size:800%;
+    color: rgb(1249, 54, 54
+    );
+    background-image: url(images/pngtree-poop-character-3d-render-png-image_11381095.png);
+}
+
+h1{
+    color: rgb(249, 54, 54);
+    background-color: rgb(174, 131, 71);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+p{
+    rotate: calc(3deg);
+}
